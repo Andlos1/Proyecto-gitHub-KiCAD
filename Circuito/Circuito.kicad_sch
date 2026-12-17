@@ -2074,6 +2074,10 @@
 		(color 0 0 0 0)
 		(uuid "d23bd916-d448-4b35-8435-67b93727c03d")
 	)
+	(no_connect
+		(at 63.5 39.37)
+		(uuid "2a40bd1b-fce5-4392-84de-6087a2ba5671")
+	)
 	(wire
 		(pts
 			(xy 189.23 57.15) (xy 189.23 68.58)
@@ -3440,7 +3444,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx01_Slide_6.7x4.1mm_W6.73mm_P2.54mm_LowProfile_JPin"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK"
 			(at 115.57 62.23 0)
 			(hide yes)
 			(show_name no)
